@@ -1,5 +1,11 @@
 # Changelog
 
+## December 7, 2026 — 32-page print edition
+
+- Set reading text and table entries at 11 pt, references and captions at 10 pt, and running headers and footers at 9 pt. Expanded the guide from 23 to 32 US Letter pages.
+- Gave the delivered-quote worksheet its own page. Each printer has a separate column, and all 26 fillable fields accept 11 pt entries.
+- Kept each collector record and each alphabetical index row together. Updated the contents, bookmarks, printed page references and README for the new pagination.
+
 ## December 7, 2026 — 23-page audited edition
 
 - Reflowed the 30-page guide into 23 US Letter pages. The seven price examples, 25 numbered printer references and all 66 catalog IDs are included. The price worksheet has separate fields for stock, arrival, print, fees, shipping, tax and delivered total.

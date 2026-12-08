@@ -1,6 +1,6 @@
 # Print Plan & Collector’s Guide
 
-[Open the 23-page guide](Print_Plan_and_Collectors_Guide.pdf)
+[Open the 32-page guide](Print_Plan_and_Collectors_Guide.pdf)
 
 Print one illustrated book for delivery in the United States, or identify a crowdfunded horror-comic edition by its binding, campaign and marketplace history. This edition was revised December 7, 2026.
 
@@ -9,17 +9,18 @@ Print one illustrated book for delivery in the United States, or identify a crow
 | Pages | Subject | What you can do |
 | --- | --- | --- |
 | 1 | Contents | Jump to either part, the printer sources or the alphabetical catalog index. |
-| 2–3 | Printer selection, materials and prices | Compare stocks and bindings, check seven one-copy price examples, and record delivered quotes for Lulu, Mixam and Printivity. |
-| 4–5 | Interior files, covers and order setup | Check bleed, margins, image resolution, color profiles and cover fit. Enter the page count required by each printer. |
-| 6–8 | Proofing, service and printer sources | Review a proof, interpret the dated service ratings, and look up the 25 numbered printer references. |
-| 9–18 | Horror-comic catalog | Read the guide to campaign and marketplace evidence, then identify all 66 records across six groups. |
-| 19–23 | Title and source index | Find a title alphabetically. Follow the page number from a record to its sources and back, or use the printed web address. |
+| 2–3 | Printer selection, materials and order settings | Choose a printer, compare stocks and bindings, and enter the 120-page example consistently. |
+| 4–5 | One-copy prices and quote worksheet | Check seven one-copy prices, then record delivered quotes for Lulu, Mixam and Printivity on page 5. |
+| 6–8 | Interior export, cover fit and proofing | Check bleed, margins, image resolution and cover fit, then review the proof and service ratings. |
+| 9–10 | Printer sources | Look up the 25 numbered references for specifications, prices and proof requirements. |
+| 11–24 | Horror-comic catalog | Read the guide to campaign and marketplace evidence, then identify all 66 records across six groups. |
+| 25–32 | Title and source index | Look up a title alphabetically and follow its printed page reference or link back to the record. |
 
 ## Printing the example book
 
-The 23-page PDF is the reference guide. Its worked example starts with the reader’s own 119-page manuscript and adds one final blank for a 120-page US Letter interior. The guide gives separate dimensions for Lulu and KDP full-bleed interiors. It also shows how paper stock affects a paperback spine estimate and how to check the final design against the printer’s generated cover template.
+The 32-page PDF is the reference guide. Its worked example starts with the reader’s own 119-page manuscript and adds one final blank for a 120-page US Letter interior. The guide gives separate dimensions for Lulu and KDP full-bleed interiors. It also shows how paper stock affects a paperback spine estimate and how to check the final design against the printer’s generated cover template.
 
-The seven price examples cover six calculations using published rates and one flat-rate press proof. The figures are U.S. print charges from the December 2026 edition. To obtain a delivered total, enter the job in each printer’s calculator and use the worksheet on page 3 to record the print charge, fees, shipping and tax for the same destination and delivery service. Type into its 26 PDF fields or print it and write by hand. Add the delivered total manually. Enter “pending” for a charge the printer has yet to quote.
+The seven price examples cover six calculations using published rates and one flat-rate press proof. The figures are U.S. print charges from the December 2026 edition. To obtain a delivered total, enter the job in each printer’s calculator and use the worksheet on page 5 to record the print charge, fees, shipping and tax for the same destination and delivery service. Type into its 26 PDF fields or print it and write by hand. Add the delivered total manually. Enter “pending” for a charge the printer has yet to quote.
 
 ## Identifying a collector’s edition
 
