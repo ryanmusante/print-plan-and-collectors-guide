@@ -1,5 +1,18 @@
 # Changelog
 
+## December 7, 2026 — 23-page audited edition
+
+- Reflowed the 30-page guide into 23 US Letter pages. The seven price examples, 25 numbered printer references and all 66 catalog IDs are included. The price worksheet has separate fields for stock, arrival, print, fees, shipping, tax and delivered total.
+- Distinguished the prepared 120-page interior from the four cover surfaces. Added the 124-page total for a quote that includes covers. Clarified the conflicting wording about Lulu’s 80 lb stock, Blurb’s magazine page increments, KDP’s full-bleed gutter allowance and the product-specific PrestoPhoto Wire-O setup.
+- Corrected the basis of Printivity’s 4.8/5 Feefo rating to 453 service ratings in the preceding year. The profile displayed 17,780 reviews overall. The December 3 Trustpilot figures retain their historical date.
+- Distinguished optional slipcases, signed plates and retail art credits from standard campaign rewards. Separated the print and digital contents of *From the Static*. The previous *Weird Tales* display showed $156,449 from 1,913 backers. The December 7 check showed $156,505 from 1,914. Identified its original Lovecraft Mythos story.
+- Distinguished indexed asking prices from completed sales and seller descriptions from independently verified edition details. Restored item-level locators where available. Preserved historical observations and their limits when the original item could no longer be checked.
+- Repaginated the contents and alphabetical index. Each catalog record links to its own source row, and each index row links back to the record. Updated the running page counts and bookmarks for the shorter edition.
+- Made the quote worksheet fillable on screen and printable on paper. The 26 labeled fields cover the job and three vendor quotes. A worked example on page 3 shows how to add the delivered total.
+- Added the source-index page number to each catalog card, a return to contents on each interior page, and a dated example of an asking price plus shipping. Updated the *Haunthology* campaign dates and added the publisher’s retail paperback identifier.
+- Added Lulu’s spine-lettering clearance and guidance on reviewing the files processed by the printer. Improved text extraction order for catalog groups and numbered printer references.
+- Corrected the README’s attribution instructions and compared the bundled license with the official CC BY 4.0 English text. The archive contains the same four release files as the supplied ZIP.
+
 ## December 7, 2026 — Revised and independently rechecked
 
 ### Print plan
@@ -30,8 +43,8 @@
 
 ### Audit coverage and presentation
 
-- Reviewed all 20 original PDF pages, including charts, table cells, legends, footers and references. A layout-preserving extraction of the supplied PDF contained 846 nonblank lines. The original README had 42 lines, the changelog had 19 and the license had 396.
-- Reviewed the 53 numbered printer references and 65 original collector records, which linked to 63 distinct collector-source addresses. A reference that returned no content was checked against other available evidence. A changing marketplace or review page establishes only what its captured content supports.
+- Reviewed all 20 pages of the source edition, including charts, table cells, legends, footers and references. That review counted 846 nonblank lines in its layout-preserving PDF text extraction, 42 lines in its source README, 19 in its source changelog and 396 in its license.
+- Reviewed the source edition’s 53 numbered printer references and 65 collector records. Those records linked to 63 distinct collector-source addresses. The revised 30-page guide grouped its printer bibliography into 25 numbered entries on pages 9–10. A reference that returned no content was checked against other available evidence. A changing marketplace or review page establishes only what its captured content supports.
 - Rechecked the assembled revision against vendor and campaign records. The second pass resolved the paper-stock assumption in the Lulu formula, the Blurb page-count discrepancy, alternate project and marketplace links, and conflicting paperback pagination.
 - Set the guide in US Letter with embedded type, running section titles, a linked contents page, an alphabetical title index and printable source addresses. Catalog records stay together across page breaks.
 - Validated all 66 records against the exported PDF. Checked 84 bookmarks, internal destinations, external link targets, font embedding, extractable text, page bounds, tagged structure, attribution metadata and ZIP integrity. Reviewed every rendered page.
@@ -58,7 +71,7 @@ These were the source-review outcomes reported for the December 2 snapshot. The 
 
 ## December 3, 2026 — Source review
 
-- Reviewed printer pricing and ratings. The printer bibliography identifies two sources carried forward from an earlier check.
+- Reviewed printer pricing and ratings. The bibliography for that edition identified two sources carried forward from an earlier check.
 - Recorded the results for all 65 collector entries. The review marked 31 confirmed, two updated, eight partial, and 24 unreachable.
 
 ## December 2, 2026 — Compiled edition
