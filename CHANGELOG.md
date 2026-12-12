@@ -1,5 +1,48 @@
 # Changelog
 
+## December 12, 2026 — 40-page edition
+
+[Open the revised guide](Print_Plan_and_Collectors_Guide.pdf) · [Page map and instructions](README.md)
+
+### Print plan and worksheet
+
+- Separated the 40-page guide from the 120-page example. Counted 60 two-sided leaves and explained when the cover brings a quote to 124 sides. Distinguished Mixam’s separate-cover entry from Printivity’s count.
+- Recalculated all seven U.S. print charges. Distinguished KDP’s proof procedure from an author copy and identified the conditions on BookBaby and 48 Hour Books proofs.
+- Documented conflicting Blurb magazine minimums, Printivity page limits and PrintNinja minimum orders. The [PrintNinja FAQ](https://printninja.com/help/) conflicts with its [domestic crowdfunding offer](https://printninja.com/kickstarter-indiegogo-crowdfunding-printing-service/). Obtain a written one-copy quote.
+- Identified where each margin starts and distinguished the submitted KDP page size from the white space added during production. Compared Lulu’s table and export checklist. Restricted the 0.330-inch spine estimate to the 60 lb example. Retained the generated template for the recommended 80 lb stock.
+- Updated image export, color and Wire-O cover requirements. Added approval, proof inspection and defect-reporting steps. Expanded the links under the existing 25 printer references.
+- Preserved the reported December 3 scores and added a second dated comparison for seven Trustpilot profiles. The later [Feefo profile](https://www.feefo.com/en-US/reviews/mgx-copy) showed 444 service ratings over the preceding year and 17,780 reviews overall.
+- Retained all 26 worksheet names and 11 pt entries. Added explicit treatment of pending and included charges. The worked example and manual totals are on page 5.
+
+### Collector records
+
+| Records | What changed |
+| --- | --- |
+| L01–L04 | Replaced the interim [Fearless Dawn](https://www.kickstarter.com/projects/asylumpress/fearless-dawn-the-battle-of-gigante-pequeno-1) and [Dark Veil](https://www.kickstarter.com/projects/darkveilcomics/dark-veil-origins-yuki-onna-1) figures. Preserved differences between the platform and trackers. Confirmed that *Ms. Mist* still offered launch notifications. |
+| P01–P02 | Distinguished freight estimates from delivery and added the December 8 [Phantom production update](https://phantom-of-the-opera.backerkit.com/hosted_preorders/project_updates). Eight new pages brought the combined preview to 22. |
+| C01–C16, E20, F07 | Checked campaign dates, amounts, currencies and backers. Distinguished announced formats, selected rewards, creator credits and retail preorders. C14 opened in 2025 and ended in 2026. |
+| B01–B15 | Separated offers, item feedback, seller grades, reported sales and lots. Preserved the two shipping observations for B02. Distinguished campaign allocations from the regular printing in B12. Kept missing sale amounts and unsupported print runs qualified. |
+| E01–E19, E21, E22, F05 | Matched earlier projects to publishers, stores and later editions. Retained conflicting descriptions for *Doctor Zomba’s Ghostly Tales*, *From the Static*, *Shades of Fear* and other titles. Distinguished the two attempts to fund *Tales from the Cryptic Closet 4*. |
+| F01–F04, F06 | Rechecked project formats and fulfillment evidence. Recovered the failed [2019–20 Gore Shriek campaign](https://www.kickstarter.com/projects/fantaco/gore-shriek-delectus-2020-full-color-horror-comic-anthology) and the [funded 2020 relaunch](https://www.kickstarter.com/projects/fantaco/gore-shriek-delectus-2020-128pg-horror-comic-anthology). The 200-copy claim remains unconfirmed. |
+
+### Final source checks
+
+- Clarified the [Mixam interior count](https://mixam.com/support/pagecount). For the example, 120 interior pages plus the printed outer covers gives 122 printed sides. Printing both inside covers brings it to 124.
+- Updated [Weird Tales](https://www.kickstarter.com/projects/monstrousverse/weird-tales-graphic-novel) from the December 7 reading to $156,673 from 1,916 backers. Refreshed the [Hallowed Ground](https://www.backerkit.com/projects/deathline/afterlife1) and [Witching Season](https://www.backerkit.com/projects/philfalco/witch-anthology) tracker comparisons.
+- Recovered the start dates and primary campaign pages for B03, B04 and B05. Separated an auction with no bids from the two fixed-price offers for B07. Explained the stretch goals behind B10’s change from 48 to 64 pages.
+- Checked the [Cinema Purgatorio rewards](https://www.kickstarter.com/projects/avatarpress/alan-moores-cinema-purgatorio/rewards) for B02 and B12. The $115 and $565 tiers both sold out. Backer counts imply 656 standard, 189 signed and 26 sketched *Providence* hardcovers. These counts cannot establish print runs.
+- Added a third catalog count for E03, clarified E04’s source attribution and added retail identifiers for E07 and E13. Checked E16’s digital description. Added [Haunthology shipping evidence](https://haunthology.backerkit.com/hosted_preorders/project_updates) and distinguished the F06 hardcover tiers.
+
+### File checks
+
+- Rebuilt the contents, section headings, footers, 116 bookmarks and 197 named destinations. Kept each record and its corresponding source row together on their respective pages.
+- Matched the 66 record texts and 236 printed source addresses to the final PDF. Tested every worksheet field by saving and reopening a separate filled copy. Reviewed all 40 rendered pages.
+- Updated the README and credit instructions. Preserved the supplied LICENSE byte for byte.
+
+## Reading the earlier entries
+
+The entries below preserve the project’s change history. Their dates, page references, counts and evidence assessments apply to earlier editions. The historical reports count 846 and 848 nonblank lines for a 20-page PDF. The underlying files and extraction settings are unavailable for reconciliation. The December 3 classifications cover 65 distinct IDs before E22. Use the December 12 guide for current evidence, including F03, and page 5 for the worksheet.
+
 ## December 7, 2026 — 32-page print edition
 
 - Set reading text and table entries at 11 pt, references and captions at 10 pt, and running headers and footers at 9 pt. Expanded the guide from 23 to 32 US Letter pages.
