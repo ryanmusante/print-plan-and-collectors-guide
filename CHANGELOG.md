@@ -1,107 +1,162 @@
 # Changelog
 
-## December 12, 2026 — 40-page edition
+This changelog follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
+The Print Plan & Collector’s Guide identifies editions by date and title.
 
-[Open the revised guide](Print_Plan_and_Collectors_Guide.pdf) · [Page map and instructions](README.md)
+## Campaign evidence - 2026-12-17
 
-### Print plan and worksheet
+### Fixed
 
-- Separated the 40-page guide from the 120-page example. Counted 60 two-sided leaves and explained when the cover brings a quote to 124 sides. Distinguished Mixam’s separate-cover entry from Printivity’s count.
-- Recalculated all seven U.S. print charges. Distinguished KDP’s proof procedure from an author copy and identified the conditions on BookBaby and 48 Hour Books proofs.
-- Documented conflicting Blurb magazine minimums, Printivity page limits and PrintNinja minimum orders. The [PrintNinja FAQ](https://printninja.com/help/) conflicts with its [domestic crowdfunding offer](https://printninja.com/kickstarter-indiegogo-crowdfunding-printing-service/). Obtain a written one-copy quote.
-- Identified where each margin starts and distinguished the submitted KDP page size from the white space added during production. Compared Lulu’s table and export checklist. Restricted the 0.330-inch spine estimate to the 60 lb example. Retained the generated template for the recommended 80 lb stock.
-- Updated image export, color and Wire-O cover requirements. Added approval, proof inspection and defect-reporting steps. Expanded the links under the existing 25 printer references.
-- Preserved the reported December 3 scores and added a second dated comparison for seven Trustpilot profiles. The later [Feefo profile](https://www.feefo.com/en-US/reviews/mgx-copy) showed 444 service ratings over the preceding year and 17,780 reviews overall.
-- Retained all 26 worksheet names and 11 pt entries. Added explicit treatment of pending and included charges. The worked example and manual totals are on page 5.
+- Added the [December 17 comparison](README.md#campaign-status-on-december-16-2026) for the two funding totals displayed for L01. Preserved the December 16 snapshot on page 12.
 
-### Collector records
+## Campaign totals and delivered costs - 2026-12-16
 
-| Records | What changed |
-| --- | --- |
-| L01–L04 | Replaced the interim [Fearless Dawn](https://www.kickstarter.com/projects/asylumpress/fearless-dawn-the-battle-of-gigante-pequeno-1) and [Dark Veil](https://www.kickstarter.com/projects/darkveilcomics/dark-veil-origins-yuki-onna-1) figures. Preserved differences between the platform and trackers. Confirmed that *Ms. Mist* still offered launch notifications. |
-| P01–P02 | Distinguished freight estimates from delivery and added the December 8 [Phantom production update](https://phantom-of-the-opera.backerkit.com/hosted_preorders/project_updates). Eight new pages brought the combined preview to 22. |
-| C01–C16, E20, F07 | Checked campaign dates, amounts, currencies and backers. Distinguished announced formats, selected rewards, creator credits and retail preorders. C14 opened in 2025 and ended in 2026. |
-| B01–B15 | Separated offers, item feedback, seller grades, reported sales and lots. Preserved the two shipping observations for B02. Distinguished campaign allocations from the regular printing in B12. Kept missing sale amounts and unsupported print runs qualified. |
-| E01–E19, E21, E22, F05 | Matched earlier projects to publishers, stores and later editions. Retained conflicting descriptions for *Doctor Zomba’s Ghostly Tales*, *From the Static*, *Shades of Fear* and other titles. Distinguished the two attempts to fund *Tales from the Cryptic Closet 4*. |
-| F01–F04, F06 | Rechecked project formats and fulfillment evidence. Recovered the failed [2019–20 Gore Shriek campaign](https://www.kickstarter.com/projects/fantaco/gore-shriek-delectus-2020-full-color-horror-comic-anthology) and the [funded 2020 relaunch](https://www.kickstarter.com/projects/fantaco/gore-shriek-delectus-2020-128pg-horror-comic-anthology). The 200-copy claim remains unconfirmed. |
+### Changed
 
-### Final source checks
+- Confirmed the December 16 status of all four watchlist projects and dated the printer ratings. Set the delivered costs on page 5 to copy in row order.
+- Updated [L01 and L02 on page 12](Print_Plan_and_Collectors_Guide.pdf#page=12) from the two Kickstarter pages. The earlier snapshots showed $90,975 from 705 backers and $12,654 from 199 backers, respectively. The tracker remains a separate observation.
+- Checked the original campaigns for E16 and F03 against their Kickstarter records. Kept their later campaigns separate.
+- Clarified the distinction between a freight estimate, a parcel acceptance scan and delivery to a buyer.
+- Replaced the blank grid on [page 5](Print_Plan_and_Collectors_Guide.pdf#page=5) with three hypothetical quotes. Only one meets both the budget and the delivery deadline.
+- Added a dated comparison and direct campaign links to the reader notes.
 
-- Clarified the [Mixam interior count](https://mixam.com/support/pagecount). For the example, 120 interior pages plus the printed outer covers gives 122 printed sides. Printing both inside covers brings it to 124.
-- Updated [Weird Tales](https://www.kickstarter.com/projects/monstrousverse/weird-tales-graphic-novel) from the December 7 reading to $156,673 from 1,916 backers. Refreshed the [Hallowed Ground](https://www.backerkit.com/projects/deathline/afterlife1) and [Witching Season](https://www.backerkit.com/projects/philfalco/witch-anthology) tracker comparisons.
-- Recovered the start dates and primary campaign pages for B03, B04 and B05. Separated an auction with no bids from the two fixed-price offers for B07. Explained the stretch goals behind B10’s change from 48 to 64 pages.
-- Checked the [Cinema Purgatorio rewards](https://www.kickstarter.com/projects/avatarpress/alan-moores-cinema-purgatorio/rewards) for B02 and B12. The $115 and $565 tiers both sold out. Backer counts imply 656 standard, 189 signed and 26 sketched *Providence* hardcovers. These counts cannot establish print runs.
-- Added a third catalog count for E03, clarified E04’s source attribution and added retail identifiers for E07 and E13. Checked E16’s digital description. Added [Haunthology shipping evidence](https://haunthology.backerkit.com/hosted_preorders/project_updates) and distinguished the F06 hardcover tiers.
+## Print costs and edition checks - 2026-12-16
 
-### File checks
+### Added
 
-- Rebuilt the contents, section headings, footers, 116 bookmarks and 197 named destinations. Kept each record and its corresponding source row together on their respective pages.
-- Matched the 66 record texts and 236 printed source addresses to the final PDF. Tested every worksheet field by saving and reopening a separate filled copy. Reviewed all 40 rendered pages.
-- Updated the README and credit instructions. Preserved the supplied LICENSE byte for byte.
+- Added a [seven-product price table](README.md#check-the-seven-print-charges) with US rates, proof conditions and printer links. Confirmed the December 12 examples on page 4.
+- Added a [delivered-price comparison](README.md#check-the-break-even-price), the three page counts for E03 and a [license check](README.md#verify-the-pdf-and-license).
+- Linked the P01 freight estimate, P02 preview and F07 dispatch schedule. Distinguished the E10 retail paperback and E17 print variants.
 
-## Reading the earlier entries
+### Changed
 
-The entries below preserve the project’s change history. Their dates, page references, counts and evidence assessments apply to earlier editions. The historical reports count 846 and 848 nonblank lines for a 20-page PDF. The underlying files and extraction settings are unavailable for reconciliation. The December 3 classifications cover 65 distinct IDs before E22. Use the December 12 guide for current evidence, including F03, and page 5 for the worksheet.
+- Clarified [KDP proof markings and author copies](https://kdp.amazon.com/en_US/help/topic/G7BBN68RYX5UMDZF), shipping exclusions, cover templates and damaged Lulu deliveries.
+- Matched [four eBay offers](README.md#read-the-sale-evidence) for B03, B06, B11 and B12 to item numbers and shipping quotes. Explained why B07, B13 and B15 lacked confirmed individual sale prices.
 
-## December 7, 2026 — 32-page print edition
+### Fixed
 
-- Set reading text and table entries at 11 pt, references and captions at 10 pt, and running headers and footers at 9 pt. Expanded the guide from 23 to 32 US Letter pages.
-- Gave the delivered-quote worksheet its own page. Each printer has a separate column, and all 26 fillable fields accept 11 pt entries.
-- Kept each collector record and each alphabetical index row together. Updated the contents, bookmarks, printed page references and README for the new pagination.
+- Distinguished B12’s $170 signed hardcover with a certificate from the $975 asking price for a lettered copy with a sketch. The earlier $170 sketch offer remained unverified.
+- Improved line breaks in the Blurb calculation and measurements on pages 4, 7, 17 and 28.
 
-## December 7, 2026 — 23-page audited edition
+## Print preparation and edition evidence - 2026-12-15
 
-- Reflowed the 30-page guide into 23 US Letter pages. The seven price examples, 25 numbered printer references and all 66 catalog IDs are included. The price worksheet has separate fields for stock, arrival, print, fees, shipping, tax and delivered total.
-- Distinguished the prepared 120-page interior from the four cover surfaces. Added the 124-page total for a quote that includes covers. Clarified the conflicting wording about Lulu’s 80 lb stock, Blurb’s magazine page increments, KDP’s full-bleed gutter allowance and the product-specific PrestoPhoto Wire-O setup.
-- Corrected the basis of Printivity’s 4.8/5 Feefo rating to 453 service ratings in the preceding year. The profile displayed 17,780 reviews overall. The December 3 Trustpilot figures retain their historical date.
-- Distinguished optional slipcases, signed plates and retail art credits from standard campaign rewards. Separated the print and digital contents of *From the Static*. The previous *Weird Tales* display showed $156,449 from 1,913 backers. The December 7 check showed $156,505 from 1,914. Identified its original Lovecraft Mythos story.
-- Distinguished indexed asking prices from completed sales and seller descriptions from independently verified edition details. Restored item-level locators where available. Preserved historical observations and their limits when the original item could no longer be checked.
-- Repaginated the contents and alphabetical index. Each catalog record links to its own source row, and each index row links back to the record. Updated the running page counts and bookmarks for the shorter edition.
-- Made the quote worksheet fillable on screen and printable on paper. The 26 labeled fields cover the job and three vendor quotes. A worked example on page 3 shows how to add the delivered total.
-- Added the source-index page number to each catalog card, a return to contents on each interior page, and a dated example of an asking price plus shipping. Updated the *Haunthology* campaign dates and added the publisher’s retail paperback identifier.
-- Added Lulu’s spine-lettering clearance and guidance on reviewing the files processed by the printer. Improved text extraction order for catalog groups and numbered printer references.
-- Corrected the README’s attribution instructions and compared the bundled license with the official CC BY 4.0 English text. The archive contains the same four release files as the supplied ZIP.
+### Added
 
-## December 7, 2026 — Revised and independently rechecked
+- Added the [KDP proof order limit](https://kdp.amazon.com/en_US/help/topic/GVEG4YA9G2T7N6DR), a full-bleed pixel example and guidance on mirroring tabs and gutters.
+- Added the [retail paperback ISBN](https://www.simonandschuster.com/books/LONDON-AFTER-MIDNIGHT/Dirk-Manning/9798888760338) for B09 alongside the campaign’s leatherbound hardcover.
+- Flagged conflicting F03 cover descriptions at [FantaCo](https://fantaco.net/gore-shriek-delectus-2020-softcover-a/) and [Pinceel](https://www.pinceel.be/index.php?lang=nl&p=Fantaco&task=publisher). Flagged the shared ISBN on Blue Fox’s E17 [paperback](https://bluefoxbookstore.com/product/the-thing-on-the-doorstep-graphic-novel-paperback/) and hardcover.
 
-### Print plan
+### Changed
 
-- Distinguished the 120-page example interior from the guide’s own 30-page PDF. Clarified separate-cover quotes, four cover surfaces, intentional blank pages and page sides versus leaves.
-- Corrected full-bleed setup for a US Letter paperback. Lulu specifies 8.75 × 11.25 in. KDP specifies 8.625 × 11.25 in. Added a facing-edge diagram and printer-specific margin guidance.
-- Restricted the 0.330 in Lulu paperback spine estimate to its 60 lb paper assumption. The 80 lb recommendation uses the generated template. Casewrap, Magazine and Wire-O products have separate cover requirements.
-- Recomputed every per-page price. Distinguished the flat-rate BookBaby proof, KDP’s marked proof, published price calculations and delivered quotes. Added a writable quote comparison.
-- Documented Blurb’s 20-page pricing basis and its separate 24-page magazine minimum. The worked 120-page job satisfies the page-count requirement. Identified other product-specific qualifications in the vendor references.
-- Preserved the December 3 service scores with their original review counts. Revised the purchase recommendation around physical specifications, proofing and delivered cost.
+- Provided 26 spaces for handwritten quotes on [page 5 of the guide](Print_Plan_and_Collectors_Guide.pdf). Kept totals pending until all charges were known.
+- Separated interior pages, cover sides and Mixam’s quote count. Specified generated cover templates for both paper weights.
+- Dated review profiles and L02 evidence. Distinguished earlier offers, lots and tracker prices for B03, B06, B11–B13 and B15. Separated earlier reports from the funded E16 and F03 relaunches.
 
-### Collector catalog
+### Fixed
 
-| Record or title | Correction |
-| --- | --- |
-| L01–L04 | Replaced the historical “live now” heading with a dated watchlist. Recorded the ended *Afterlife with Archie* campaign and separated *Ms. Mist* prelaunch evidence from an unverified opening date. |
-| P01–P02 | Distinguished the *Witching Hours* freight update from delivery to backers. Added the funded *Phantom of the Opera* result and identified the scope of the preview updates. |
-| C01–C16 | Located funded results for all 16 originally numbered 2026 entries. Replaced interim or mixed-currency figures where evidence allowed, including *Ruffian Meat* in euros. Confirmed Daniel Gorman’s *Cemetery Plots Issue #4* against the completed project. |
-| B02 and B12 | Distinguished seller grading from third-party certification. Separated reconstructed pledge allocations from verified print runs and identified the limits of the advertised *Providence Act 1* tiers. |
-| B03, B06 and B11 | Recovered item-level sources for *Cult of Dracula*, *Kolchak Meets the Classic Monsters* and *Nocturnals: Darkly*. Kept individual items and lots distinct. |
-| B08 and E03 | Added edition identifiers and documented retail pagination disagreements between the publisher and trade reviews. |
-| B13 and B15 | Identified the $74 *Providence Compendium* observation as a multi-book sale. Traced the $225 *Vampire Hunter D* tracker record to the original eBay item number and attributed the amount to the tracker. |
-| E02, E05, E06 and E13 | Identified Canadian-dollar funding. Corrected the reported *Everglade Angels* amount. |
-| E07 and E10 | Separated the 2023 print campaign for *From the Static* from the digital release. Distinguished the *Murder Drones* campaign editions from the retail paperback scheduled for January 12, 2027. |
-| E20, F05 and F07 | Refiled *Vermilliön* and *Mother House* with the 2026 campaigns, and *Haunthology* with earlier campaigns. Preserved their IDs. |
-| E22 | Restored *Day of the Dead Girl Special Edition* using the publisher’s description and the completed Kickstarter hardcover campaign. |
-| F03 | Identified the retail hardcover and the publisher’s separate softcover. The reported campaign result, 200-copy run and related-item asking price remain unverified. |
+- Restored E07’s archived [shop offer](https://web.archive.org/web/20230329105315/https://bandofbards.com/product/fts/) and [digital release](https://web.archive.org/web/20230112210652/https://globalcomix.com/c/from-the-static/chapters/en/1/). Distinguished the 146-page digital listing from the later 148-page description.
+- Replaced the stale F05 paperback link with the publisher’s Jeremy Haun profile and retained the retailer listing.
+- Repaired 66 index reference tags, removed duplicate link containers and added the PDF/UA-1 identifier. The PDF passed automated checks in veraPDF 1.30.4.
+- Reproduced 846 nonblank lines in the December 6 public PDF at commit `75173a9` using Poppler 25.03.0 in layout mode. The December 6 review reported 848 lines. Its exact input and method remain unknown.
 
-### Audit coverage and presentation
+## 40-page edition - 2026-12-12
 
-- Reviewed all 20 pages of the source edition, including charts, table cells, legends, footers and references. That review counted 846 nonblank lines in its layout-preserving PDF text extraction, 42 lines in its source README, 19 in its source changelog and 396 in its license.
-- Reviewed the source edition’s 53 numbered printer references and 65 collector records. Those records linked to 63 distinct collector-source addresses. The revised 30-page guide grouped its printer bibliography into 25 numbered entries on pages 9–10. A reference that returned no content was checked against other available evidence. A changing marketplace or review page establishes only what its captured content supports.
-- Rechecked the assembled revision against vendor and campaign records. The second pass resolved the paper-stock assumption in the Lulu formula, the Blurb page-count discrepancy, alternate project and marketplace links, and conflicting paperback pagination.
-- Set the guide in US Letter with embedded type, running section titles, a linked contents page, an alphabetical title index and printable source addresses. Catalog records stay together across page breaks.
-- Validated all 66 records against the exported PDF. Checked 84 bookmarks, internal destinations, external link targets, font embedding, extractable text, page bounds, tagged structure, attribution metadata and ZIP integrity. Reviewed every rendered page.
-- Retained the four release files. The license matches the source byte for byte.
+### Added
 
-### December 3 classifications preserved for reference
+- Published the [40-page guide](https://github.com/ryanmusante/print-plan-and-collectors-guide/blob/d5e54bcf730dc0a9531756d6439b82779c403979/Print_Plan_and_Collectors_Guide.pdf) with 66 records, 236 printed source addresses, 116 bookmarks and 197 named destinations.
+- Added proof inspection and defect reporting steps. Explained which charges to mark included or pending on the 26-field worksheet.
+- Added a second dated comparison of seven Trustpilot profiles. [Feefo](https://www.feefo.com/en-US/reviews/mgx-copy) showed 444 service ratings over the prior year and 17,780 reviews overall.
+- Added the December 8 [Phantom production update](https://phantom-of-the-opera.backerkit.com/hosted_preorders/project_updates). Eight new pages brought the preview to 22.
+- Added E03’s third catalog count, E07 and E13 retail identifiers and [Haunthology shipping evidence](https://haunthology.backerkit.com/hosted_preorders/project_updates).
 
-These were the source-review outcomes reported for the December 2 snapshot. The December 7 guide provides the revised evidence beside each record. E22 was added after the historical review.
+### Changed
+
+- Distinguished the 120-page job from the guide. Counted 60 two-sided leaves, 122 printed sides with outer covers or 124 with both inside covers. Compared [Mixam’s separate cover](https://mixam.com/support/pagecount) with Printivity’s count.
+- Recalculated all seven print charges and distinguished KDP proofs, author copies and the conditions on BookBaby and 48 Hour Books proofs.
+- Documented conflicting Blurb minimums and Printivity limits. Recommended a written one-copy quote where the [PrintNinja FAQ](https://printninja.com/help/) and [crowdfunding offer](https://printninja.com/kickstarter-indiegogo-crowdfunding-printing-service/) differed.
+- Clarified KDP margins and production allowances, Lulu’s stock-specific templates, image export, color and Wire-O covers.
+- Updated [Fearless Dawn](https://www.kickstarter.com/projects/asylumpress/fearless-dawn-the-battle-of-gigante-pequeno-1), [Dark Veil](https://www.kickstarter.com/projects/darkveilcomics/dark-veil-origins-yuki-onna-1), [Hallowed Ground](https://www.backerkit.com/projects/deathline/afterlife1) and [Witching Season](https://www.backerkit.com/projects/philfalco/witch-anthology) figures. Recorded $156,673 from 1,916 backers for [Weird Tales](https://www.kickstarter.com/projects/monstrousverse/weird-tales-graphic-novel).
+- Distinguished funding, formats, rewards and preorders for C01–C16, E20 and F07. Recorded C14’s 2025 start and 2026 close.
+- Separated B02’s two shipping quotes, B07’s zero-bid auction and B10’s expansion from 48 to 64 pages.
+- Distinguished the [Cinema Purgatorio rewards](https://www.kickstarter.com/projects/avatarpress/alan-moores-cinema-purgatorio/rewards) from print runs. The $115 and $565 tiers sold out. Pledges implied 656 standard, 189 signed and 26 sketched *Providence* copies.
+
+### Fixed
+
+- Restored campaign dates and sources for B03–B05. Clarified E04 attribution, E16’s digital description and the F06 hardcover tiers.
+- Distinguished both *Tales from the Cryptic Closet 4* campaigns. Preserved conflicting accounts for *Doctor Zomba’s Ghostly Tales*, *From the Static* and *Shades of Fear*.
+- Separated the failed [2019–20 Gore Shriek campaign](https://www.kickstarter.com/projects/fantaco/gore-shriek-delectus-2020-full-color-horror-comic-anthology) from its [funded 2020 relaunch](https://www.kickstarter.com/projects/fantaco/gore-shriek-delectus-2020-128pg-horror-comic-anthology). The 200-copy claim remained unconfirmed.
+
+## 32-page print edition - 2026-12-07
+
+### Changed
+
+- Expanded 23 pages to 32 US Letter pages. Set body text at 11 pt, references at 10 pt and running headers and footers at 9 pt.
+- Gave the 26-field worksheet its own page with one column per printer and 11 pt entries.
+- Kept each collector record and index row together and updated navigation for the new pagination.
+
+## 23-page audited edition - 2026-12-07
+
+### Added
+
+- Added a 26-field printable worksheet for three quotes with a worked example on page 3.
+- Added return links between all 66 records and their sources, printed index references and an asking-price example with shipping.
+- Added Lulu spine-lettering clearance, printer file checks and the *Haunthology* paperback identifier.
+
+### Changed
+
+- Condensed 30 pages to 23 while retaining seven price examples and 25 printer references.
+- Clarified Lulu’s 80 lb stock, Blurb magazine increments, KDP full-bleed gutters and PrestoPhoto Wire-O requirements.
+- Distinguished campaign extras from standard rewards, digital from print contents and asking prices from sales.
+- Updated *Weird Tales* from $156,449 and 1,913 backers to $156,505 and 1,914 backers. Identified its original Lovecraft Mythos story.
+
+### Fixed
+
+- Corrected Printivity’s 4.8/5 Feefo basis to 453 service ratings in the preceding year, with 17,780 reviews overall.
+- Corrected *Haunthology* dates, catalog reading order and CC BY 4.0 attribution instructions.
+
+## Revised and independently rechecked - 2026-12-07
+
+### Added
+
+- Expanded the 20-page source to 30 pages and added E22, *Day of the Dead Girl Special Edition*. Grouped 53 printer references into 25 entries.
+- Added a facing-edge diagram and writable quote comparison. Distinguished BookBaby’s flat-rate proof from KDP’s marked proof.
+- Added edition identifiers and conflicting retail page counts for B08 and E03. Located item records for B03, B06 and B11.
+
+### Changed
+
+- Distinguished the 120-page interior from the four cover surfaces. Documented Blurb’s 20-page pricing basis and separate 24-page magazine minimum.
+- Replaced the live campaign list with a dated L01–L04 watchlist. Recorded the end of *Afterlife with Archie* and the unconfirmed *Ms. Mist* launch date.
+- Distinguished P01 freight from delivery and P02 funding from preview updates.
+- Separated B02 and B12 seller grades and pledge counts from certification and print runs. Identified B13’s reported $74 lot and traced B15’s $225 tracker price to the listing.
+- Separated E07’s 2023 print campaign from the digital release and E10’s campaign editions from the paperback scheduled for 2027-01-12.
+- Moved E20 and F07 to 2026 campaigns and F05 to earlier campaigns without changing their IDs. Flagged F03’s unverified campaign result, 200-copy claim and related offer.
+
+### Fixed
+
+- Corrected full-bleed US Letter dimensions to 8.75 × 11.25 inches for Lulu and 8.625 × 11.25 inches for KDP.
+- Limited the 0.330-inch Lulu spine estimate to 60 lb stock. Specified a generated template for 80 lb stock and separate requirements for casewrap, magazine and Wire-O covers.
+- Located funding results for C01–C16 and corrected mixed currencies, including *Ruffian Meat* in euros. Identified Canadian dollars for E02, E05, E06 and E13 and corrected *Everglade Angels* funding.
+
+## Public release - 2026-12-06
+
+### Added
+
+- Added [reader instructions](README.md) and a CC BY 4.0 license with project-title attribution.
+
+### Changed
+
+- Generalized the 20-page guide’s preflight instructions and replaced the manuscript title in navigation and accessibility tags.
+
+### Removed
+
+- Removed personal attribution, a marketplace handle and tracking parameters from published material.
+
+## Source review - 2026-12-03
+
+### Changed
+
+- Reviewed printer prices and ratings. Identified two sources carried forward from an earlier check.
+- Classified all 65 records in the December 2 snapshot before E22 was added. Later editions revised the evidence.
 
 | Historical outcome | Count | Original IDs |
 | --- | ---: | --- |
@@ -110,20 +165,9 @@ These were the source-review outcomes reported for the December 2 snapshot. The 
 | Partial | 8 | P02, C02, C04, C07, C12, E01, E10, F04 |
 | Unreachable | 24 | L01, L02, L03, L04, P01, C01, C06, C11, C16, B09, B10, B11, B13, B14, E04, E07, E11, E12, E16, E18, E19, E21, F01, F03 |
 
-## December 6, 2026 — Public release
+## Compiled edition - 2026-12-02
 
-- Reviewed all 848 nonblank text rows in the 20-page source PDF, then checked the rendered pages, bookmarks, link labels and destinations, document properties, and embedded metadata.
-- Removed personal attribution from the cover and document metadata. Replaced the manuscript title in the print plan, navigation, and accessibility tags.
-- Reworked project-specific preflight details into guidance readers can apply to their own print files.
-- Removed a marketplace seller handle and cleaned referral and tracking parameters from source links.
-- Added repository documentation, a GitHub title and description, and the CC BY 4.0 license with project-title attribution.
+### Added
 
-## December 3, 2026 — Source review
-
-- Reviewed printer pricing and ratings. The bibliography for that edition identified two sources carried forward from an earlier check.
-- Recorded the results for all 65 collector entries. The review marked 31 confirmed, two updated, eight partial, and 24 unreachable.
-
-## December 2, 2026 — Compiled edition
-
-- Compiled the U.S. one-copy print plan, including printer comparisons, materials, file preparation, and ordering guidance.
-- Recorded a snapshot of Kickstarter horror comics and eBay listings, with edition and price details and sources for individual entries.
+- Compiled a US one-copy print plan with printer comparisons, materials, file preparation and ordering guidance.
+- Recorded Kickstarter horror comics and eBay listings with edition details, prices and sources.
