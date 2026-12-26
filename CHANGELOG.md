@@ -11,7 +11,7 @@ No unreleased changes.
 
 ### Added
 
-- Published the [44-page Revision 9 guide](Print_Plan_and_Collectors_Guide.pdf) (linearized tagged `PDF 1.7` / ISO 14289-1 `PDF/UA-1`, 441,286 bytes, 121 bookmarks, 204 named destinations, 766 internal links and 387 external links across 259 unique `https://` addresses).
+- Published the [44-page Revision 9 guide](Print_Plan_and_Collectors_Guide.pdf) (linearized tagged `PDF 1.7` / ISO 14289-1 `PDF/UA-1`, 439,978 bytes, 121 bookmarks, 204 named destinations, 766 internal links and 387 external links across 259 unique `https://` addresses).
 - Added [page 12 (`Record ID lookup`)](Print_Plan_and_Collectors_Guide.pdf#page=12) mapping all 67 permanent record IDs (`B01`–`B15`, `C01`–`C17`, `E01`–`E22`, `F01`–`F07`, `L01`–`L04`, `P01`–`P02`) to their catalog and index pages.
 - Added `C17` (*Space Hell*, co-written by D.J. Kirkbride and Adam P. Knave, drawn by Felipe Sobreiro and lettered by Frank Cvetkovic; `$9,757` against a `$9,000` goal from `377` backers) to [2026 campaigns](Print_Plan_and_Collectors_Guide.pdf#page=17) and `26` ([Smartpress](https://www.smartpress.com/offering/perfect-bound-book) PUR perfect-bound books and [Trustpilot profile](https://www.trustpilot.com/review/smartpress.com)) to [Print sources 14–26](Print_Plan_and_Collectors_Guide.pdf#page=10).
 - Added prepress specifications for spine-parallel long-grain stock ([page 3](Print_Plan_and_Collectors_Guide.pdf#page=3)), KDP barcode (`2.0 × 1.2 in`) and hardcover hinge (`0.40–0.50 in`) keep-out zones plus tagged `<Figure>` vector bleed diagrams ([page 6](Print_Plan_and_Collectors_Guide.pdf#page=6)), and Total Ink Coverage (`at most 240%` uncoated/IngramSpark, `at most 300%` coated digital), `PDF/X-1a:2001` vs. `PDF/UA-1` export profiles, and a tagged `<Figure>` spine-spread diagram ([page 7](Print_Plan_and_Collectors_Guide.pdf#page=7)).
@@ -121,7 +121,7 @@ No unreleased changes.
 
 | Revision & Date | Commit / Artifact | Pages | Bytes | PDF SHA-256 |
 | --- | --- | ---: | ---: | --- |
-| Revision 9 · `2026-12-25` | `Print_Plan_and_Collectors_Guide.pdf` | 44 | 441,286 | `2800c7c9a7c3763a33c571b127cf969c2bb617609c4ea5f59838455743bfc992` |
+| Revision 9 · `2026-12-25` | `Print_Plan_and_Collectors_Guide.pdf` | 44 | 439,978 | `b877fbf0ed8ffb9bf0267adaa170be35c958dea70b955abbbfed2e3038996a38` |
 | Revision 8 · `2026-12-17` | [`2136524`](https://github.com/ryanmusante/print-plan-and-collectors-guide/tree/213652418179338263d59e1011435175ab6ab170) | 40 | 325,905 | `af5172183a3312e986bcce4350b06c52a4a59d73b2e49ad12e02464059199945` |
 | Revision 5 · `2026-12-12` | [`d5e54bc`](https://github.com/ryanmusante/print-plan-and-collectors-guide/tree/d5e54bc) | 40 | — | Historical 40-page baseline |
 | Revision 4 · `2026-12-07` | [`9e86b62`](https://github.com/ryanmusante/print-plan-and-collectors-guide/tree/9e86b62c30e849992234709b8c85e22af4286301) | 32 | — | 32-page print edition (66 records) |

@@ -2,7 +2,7 @@
 
 A U.S. single-copy full-color book printing plan and an edition-identification catalog of 67 crowdfunded horror comics. Compiled and edited by Ryan Musante.
 
-**[Open the 44-page guide](Print_Plan_and_Collectors_Guide.pdf)** · Revision 9 · December 25, 2026 · 44 pages, US Letter · `PDF 1.7` (`PDF/UA-1`), 431 KB · [CC BY 4.0](LICENSE) · [Changelog](CHANGELOG.md)
+**[Open the 44-page guide](Print_Plan_and_Collectors_Guide.pdf)** · Revision 9 · December 25, 2026 · 44 pages, US Letter · `PDF 1.7` (`PDF/UA-1`), 430 KB · [CC BY 4.0](LICENSE) · [Changelog](CHANGELOG.md)
 
 Download the PDF locally to use its 121 bookmarks and 766 internal links; GitHub’s browser preview ignores internal PDF navigation. If a browser opens a `#page=` link at the cover, jump directly to the printed page number.
 
@@ -117,7 +117,7 @@ Shipping quotes below use ZIP `85032` (`23917` on `B01`) before tax. A dagger (`
 | Property | Revision 9 (`2026-12-25`) |
 | --- | --- |
 | Document | Searchable, linearized, tagged `PDF 1.7` (`PDF/UA-1`, ISO 14289-1) in `en-US`, 44 pages |
-| Size | `441,286` bytes (`431` KB) |
+| Size | `439,978` bytes (`430` KB) |
 | Page geometry | US Letter, `8.5 × 11 in` (`612 × 792 pt`, non-bleeding reference margins) |
 | Typography | Subsetted CID TrueType (`Identity-H`) Google Noto Serif Display, Noto Serif, Noto Sans and Noto Sans Mono (zero unused or fallback font streams) |
 | Navigation | `121` bookmarks, `204` named destinations, `766` internal links and `387` external links to `259` unique `https://` URLs |
@@ -140,8 +140,8 @@ grep --extended-regexp '^[0-9a-f]{64}  ' README.md | sha256sum --check --strict 
 ```
 
 ```text
-2800c7c9a7c3763a33c571b127cf969c2bb617609c4ea5f59838455743bfc992  Print_Plan_and_Collectors_Guide.pdf
-2f4b17f1224d8c6809c471df23bfcfe8bb7a49c1f77569d118dbf5d710c24e91  CHANGELOG.md
+b877fbf0ed8ffb9bf0267adaa170be35c958dea70b955abbbfed2e3038996a38  Print_Plan_and_Collectors_Guide.pdf
+2d5a845899e93c1f40598e7b941c793b74f9ed8989bb7174f65bb888a38d370e  CHANGELOG.md
 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
 ```
 
@@ -157,7 +157,7 @@ verapdf --flavour ua1 --format text Print_Plan_and_Collectors_Guide.pdf
 Expected output (`stat`, `pdfinfo` and `verapdf`):
 
 ```text
-441286
+439978
 Pages:           44
 Tagged:          yes
 PDF version:     1.7
